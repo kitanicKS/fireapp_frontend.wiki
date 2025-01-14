@@ -5,4 +5,13 @@
   * production ready code to be tested and released
   * feature branches are based on it
   * not to be deleted
-![deployment_strategie drawio](https://github.com/user-attachments/assets/b7712686-345f-4cab-b21a-14bfba209fb6)
+* **"feature"**
+  * naming convention for branch and pull requests: "feature_..." -> snake case
+  * to be deleted when merged
+* **"release"**
+  * naming convention for branch and pull requests: "release_..." -> snake case
+  * to be deleted when merged
+* **"hotfix"**
+  * naming convention for branch and pull requests: "release_..." -> snake case
+  * to be deleted when merged
+![Unbenanntes Diagramm-deploy-strat_frontend drawio](https://github.com/user-attachments/assets/a959d80f-535b-4f76-94e2-81765fbb59ea)
