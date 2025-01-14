@@ -1,3 +1,8 @@
+# Overview
+![Unbenanntes Diagramm-deploy-strat_frontend drawio](https://github.com/user-attachments/assets/a959d80f-535b-4f76-94e2-81765fbb59ea)
+
+# Branch Explanation and Rules
+
 * **"main"**
   * production code
   * not to be deleted
@@ -14,4 +19,4 @@
 * **"hotfix"**
   * naming convention for branch and pull requests: "_hotfix__..." -> snake case
   * to be deleted when merged
-![Unbenanntes Diagramm-deploy-strat_frontend drawio](https://github.com/user-attachments/assets/a959d80f-535b-4f76-94e2-81765fbb59ea)
+
